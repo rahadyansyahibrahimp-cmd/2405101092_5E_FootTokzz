@@ -80,6 +80,4 @@ tersedia di folder `screenshots/`.
 ## Referensi
 
 - PHP Manual: https://www.php.net/manual/en/
-- MDN Web Docs: https://developer.mozilla.org/
-- W3Schools: https://www.w3schools.com/
 - MySQL Documentation: https://dev.mysql.com/doc/
